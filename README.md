@@ -35,7 +35,7 @@ Saya juga mengelola **MolyfiLabs**, kanal konten informatif seputar AI dan tekno
 
 | Nama | Deskripsi | Teknologi |
 | --- | --- | --- |
-| [Molyfi](https://molyfi-license.molyfi.workers.dev) | Asisten AI dengan platform lisensi dan dashboard web untuk pengelolaan akses dan lisensi pengguna. | Cloudflare Workers, D1, JavaScript |
+| [Molyfi](https://molyfi.loc.cc) | Asisten AI dengan platform lisensi dan dashboard web untuk pengelolaan akses dan lisensi pengguna. | Cloudflare Workers, D1, JavaScript |
 | MolyfiLabs | Kanal konten informatif seputar AI dan teknologi untuk audiens Indonesia. | — |
 | [kusioner-penelitian](https://github.com/Aelxadreas/kusioner-penelitian) | Aplikasi web kuesioner untuk kebutuhan pengumpulan data penelitian. | TypeScript, HTML, CSS |
 | [neoxr-bot](https://github.com/Aelxadreas/neoxr-bot) | Fork WhatsApp bot berbasis Baileys untuk mempelajari otomasi percakapan. | JavaScript |
@@ -87,5 +87,5 @@ Saya juga mengelola **MolyfiLabs**, kanal konten informatif seputar AI dan tekno
 
 ## Kontak
 
-- Website: [molyfi-license.molyfi.workers.dev](https://molyfi-license.molyfi.workers.dev)
+- Website: [molyfi-license.molyfi.workers.dev](https://molyfi.loc.cc)
 - GitHub: [@Aelxadreas](https://github.com/Aelxadreas)
