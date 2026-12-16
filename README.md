@@ -87,5 +87,5 @@ Saya juga mengelola **MolyfiLabs**, kanal konten informatif seputar AI dan tekno
 
 ## Kontak
 
-- Website: [molyfi-license.molyfi.workers.dev](https://molyfi.loc.cc)
+- Website: [molyfi.loc.cc](https://molyfi.loc.cc)
 - GitHub: [@Aelxadreas](https://github.com/Aelxadreas)
